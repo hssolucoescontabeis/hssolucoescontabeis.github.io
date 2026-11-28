@@ -56,7 +56,6 @@ Criar/atualizar o Perfil da Empresa no Google com o mesmo nome, telefone e link 
 
 Procure por `PREENCHER` e `CONFIRMAR` (aparecem destacados em amarelo na página e como comentário no HTML):
 
-- `politica-de-privacidade/index.html`: data da última atualização; provedor de e-mail; decidir se nomeia encarregado.
 - `_rascunhos/`: todo o texto dos artigos, resumos, datas, slugs.
 - Depois: domínio (criar `CNAME`), redes sociais (`sameAs`), endereço/horário no JSON-LD, depoimentos autorizados (nenhum foi inventado).
 - Revisão da Política de Privacidade pela cliente (texto-base, não é parecer jurídico).
