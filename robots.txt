@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hssolucoescontabeis.com.br/sitemap.xml
